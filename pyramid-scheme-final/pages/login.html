@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pyramid Scheme — A quieter kind of social</title>
+
+<link href="/src/css/style.css" rel="stylesheet"/><link href="/assets/img/logo.svg" rel="icon"/></head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+<a aria-label="Pyramid Scheme home" class="brand" href="/"><span class="brand-mark">◈</span><span class="brand-name">Pyramid Scheme<span class="gradient-text">.</span></span></a>
+<div class="nav-label">Workspace</div>
+<nav aria-label="Main navigation" class="navlinks">
+<a data-page="home" href="/"><span>⌂</span><span class="nav-text">Overview</span></a>
+<a data-page="feed" href="/pages/feed.html"><span>▤</span><span class="nav-text">Community</span></a>
+<a data-page="profile" href="/pages/profile.html"><span>◉</span><span class="nav-text">My profile</span></a>
+<a data-page="privacy" href="/pages/privacy.html"><span>⛨</span><span class="nav-text">Privacy center</span></a>
+<a data-page="about" href="/pages/about.html"><span>ⓘ</span><span class="nav-text">About Pyramid Scheme</span></a>
+</nav>
+<div class="sidebar-bottom"><div class="status"><span class="dot"></span><span class="side-copy">Server mode</span></div><div class="side-copy">Your space. Your rules.</div></div>
+</aside>
+<div class="main">
+<header class="topbar">
+<div class="breadcrumb">PYRAMID SCHEME <span class="muted">/</span> <strong id="crumb">Log in</strong></div>
+<div class="top-actions"><a class="btn secondary small" href="/pages/login.html" id="authLink">Log in</a><div class="avatar" id="topAvatar">?</div></div>
+</header>
+<main class="content">
+
+<section class="active page" id="page-login">
+<div class="card form-card">
+<div class="eyebrow">Welcome back</div><h2 style="margin-top:10px">Good to see you.</h2><p class="sub">Sign in to pick up where you left off.</p>
+<form id="loginForm">
+<div class="field"><label for="loginUser">Username</label><input autocomplete="username" id="loginUser" placeholder="Your username" required=""/></div>
+<div class="field"><label for="loginPass">Password</label><input autocomplete="current-password" id="loginPass" placeholder="Your password" required="" type="password"/></div>
+<p class="error" id="loginMsg" role="status"></p><button class="btn full" type="submit">Enter your space  →</button>
+</form><p class="form-note">New to Pyramid Scheme? <a href="/pages/signup.html">Create an account</a></p>
+</div>
+</section>
+
+
+
+
+
+</main>
+<footer class="footnote">PYRAMID SCHEME · A quieter kind of social · Student project</footer>
+</div>
+</div>
+
+<script src="/src/js/main.js"></script></body>
+</html>

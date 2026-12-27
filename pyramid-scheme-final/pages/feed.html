@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pyramid Scheme — A quieter kind of social</title>
+
+<link href="/src/css/style.css" rel="stylesheet"/><link href="/assets/img/logo.svg" rel="icon"/></head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+<a aria-label="Pyramid Scheme home" class="brand" href="/"><span class="brand-mark">◈</span><span class="brand-name">Pyramid Scheme<span class="gradient-text">.</span></span></a>
+<div class="nav-label">Workspace</div>
+<nav aria-label="Main navigation" class="navlinks">
+<a data-page="home" href="/"><span>⌂</span><span class="nav-text">Overview</span></a>
+<a data-page="feed" href="/pages/feed.html"><span>▤</span><span class="nav-text">Community</span></a>
+<a data-page="profile" href="/pages/profile.html"><span>◉</span><span class="nav-text">My profile</span></a>
+<a data-page="privacy" href="/pages/privacy.html"><span>⛨</span><span class="nav-text">Privacy center</span></a>
+<a data-page="about" href="/pages/about.html"><span>ⓘ</span><span class="nav-text">About Pyramid Scheme</span></a>
+</nav>
+<div class="sidebar-bottom"><div class="status"><span class="dot"></span><span class="side-copy">Server mode</span></div><div class="side-copy">Your space. Your rules.</div></div>
+</aside>
+<div class="main">
+<header class="topbar">
+<div class="breadcrumb">PYRAMID SCHEME <span class="muted">/</span> <strong id="crumb">Community</strong></div>
+<div class="top-actions"><a class="btn secondary small" href="/pages/login.html" id="authLink">Log in</a><div class="avatar" id="topAvatar">?</div></div>
+</header>
+<main class="content">
+
+
+
+<section class="active page" id="page-feed">
+<div class="section-head"><div><div class="eyebrow">The community</div><h2 style="margin:8px 0">The conversation.</h2><p class="muted">Small thoughts can start good things.</p></div><span class="muted" id="feedCount">0 posts</span></div>
+<div class="two-col">
+<div class="stack">
+<div class="card">
+<form class="feed-compose" id="postForm"><div class="avatar" id="composeAvatar">?</div><div class="compose-main"><label for="postText">What’s on your mind?</label><textarea id="postText" maxlength="280" placeholder="Drop a thought into the world…" required=""></textarea><div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px"><span class="muted" style="font-size:12px"><span id="charCount">0</span>/280 characters</span><button class="btn small" type="submit">Share post ↗</button></div></div></form>
+</div>
+<div class="stack" id="feed"></div>
+</div>
+<aside class="stack">
+<div class="card side-card"><div class="eyebrow">Your space</div><h3 style="margin-top:8px">Community snapshot</h3><div class="statline"><span class="muted">Posts shared</span><strong id="statPosts">0</strong></div><div class="statline"><span class="muted">People here</span><strong id="statUsers">0</strong></div><p class="muted" style="font-size:12px;margin-top:14px">Counts come from the server.</p></div>
+<div class="card side-card"><div class="feature-icon">✦</div><h3>Keep it kind.</h3><p class="muted">Make room for different perspectives. Think before you post, and keep personal information private.</p></div>
+</aside>
+</div>
+</section>
+
+
+
+</main>
+<footer class="footnote">PYRAMID SCHEME · A quieter kind of social · Student project</footer>
+</div>
+</div>
+
+<script src="/src/js/main.js"></script></body>
+</html>
